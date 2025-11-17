@@ -38,7 +38,31 @@ namespace paro_paratrlam_tombbe
             }
             int[] paros = new int[parosDb];
             int[] paratlan = new int[paratlanDb];
-
+            int a = 0;
+            int b = 0;
+            foreach (var item in szamok)
+            {
+                if (item % 2 == 0)
+                {
+                    paros[a] = item;
+                    a++;
+                }
+                else
+                {
+                    paratlan[b] = item;
+                    b++;
+                }
+            }
+            Console.WriteLine("\nPáros elemek:");
+            foreach (var item in paros)
+            {
+                Console.Write($"{item}, ");
+            }
+            Console.WriteLine("\nPáratlan elemek:");
+            foreach (var item in paratlan)
+            {
+                Console.Write($"{item}, ");
+            }
 
             Console.ReadKey();
         }
